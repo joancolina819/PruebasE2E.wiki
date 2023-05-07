@@ -4,7 +4,7 @@
 | Pros | Contras | 
 |--------|---------|
 | El lenguaje que se utiliza para desarrollar las pruebas es fácil de entender para desarrolladores y personas del negocio| En el sistema operativo windows aún cuando todos los prerrequisitos estaban instalados costo tiempo y troubleshooting para que kraken los reconociera |
-| Es flexible en cuanto a los niveles de detalle que le permite al desarrollador probar en cada escenario | La libreria de cucumber no cuenta con documentación extensa para poder aprender como utilizar, a detalle, la herramienta. |
+| Es flexible en cuanto a los niveles de detalle que le permite al desarrollador probar en cada escenario | La librería de Cucumber no cuenta con documentación extensa para poder aprender como utilizar, a detalle, la herramienta. |
 | La curva de aprendizaje para realizar las pruebas en kraken fue corta |  Puede llegar a tomar bastante tiempo en ejecución dado la complejidad de las pruebas.|  
 |  | |  
 
