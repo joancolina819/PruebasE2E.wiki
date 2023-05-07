@@ -2,4 +2,4 @@
 
 ## Semana 5
 
-## [Pros/Contras](Pros Contras)
+## [Pros/Contras](https://github.com/joancolina819/PruebasE2E/wiki/Pros-Contras)
