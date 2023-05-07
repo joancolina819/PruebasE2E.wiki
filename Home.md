@@ -2,4 +2,4 @@
 
 ## Semana 5
 
-## [Pros Contras](Pros Contras)
+## [Pros/Contras](Pros Contras)
